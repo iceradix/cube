@@ -1,3 +1,3 @@
 # cube
 
-Cube repository.
+Minimal cube project.
