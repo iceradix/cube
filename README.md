@@ -1,6 +1,3 @@
 # cube
 
-
-
-
-Cube project repository.
+Cube repository.
